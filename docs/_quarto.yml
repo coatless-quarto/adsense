@@ -7,6 +7,8 @@ website:
   repo-url: https://github.com/coatless-quarto/adsense/
   repo-actions: [edit, issue]
   sidebar:
+    logo: "adsense-animated-logo.svg"
+    logo-alt: "A hexagon logo for the adsense extension."
     style: "floating"
     search: true
     tools:
